@@ -1,0 +1,12 @@
+[
+  { "id": "no-text-overflow", "description": "No text is cut off or overflowing its container or page boundaries" },
+  { "id": "tables-complete", "description": "All tables show complete data with text visible in every cell" },
+  { "id": "alignment", "description": "Content is properly aligned — text blocks, images, and tables are consistently positioned" },
+  { "id": "fonts-consistent", "description": "Font styles are consistent within each section (headings match headings, body matches body)" },
+  { "id": "margins", "description": "Page margins are consistent and content does not extend to the page edge" },
+  { "id": "headers", "description": "Headers and footers are present and contain appropriate content" },
+  { "id": "page-breaks", "description": "Page breaks occur at logical points — not mid-sentence or mid-table" },
+  { "id": "images-sized", "description": "Images are properly sized to fit within their containers without distortion" },
+  { "id": "colors-consistent", "description": "Color scheme is consistent throughout the document" },
+  { "id": "readable-size", "description": "All text is at least 10pt and readable without zooming" }
+]

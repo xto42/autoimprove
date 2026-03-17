@@ -1,0 +1,16 @@
+{
+  "name": "autoimprove",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "test": "bun test",
+    "gen:skill-docs": "bun run scripts/gen-skill-docs.ts"
+  },
+  "engines": {
+    "bun": ">=1.0.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0"
+  },
+  "license": "MIT"
+}

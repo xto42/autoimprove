@@ -1,0 +1,12 @@
+[
+  { "id": "no-todos", "description": "No TODO, FIXME, HACK, or XXX comments remain in the code" },
+  { "id": "no-console-log", "description": "No console.log, console.warn, or console.error statements in production code" },
+  { "id": "consistent-naming", "description": "Variables and functions follow consistent naming conventions throughout" },
+  { "id": "type-safety", "description": "TypeScript types are used correctly with no type assertion workarounds" },
+  { "id": "no-any", "description": "No usage of the 'any' type — all types are properly defined" },
+  { "id": "error-handling", "description": "All async operations and potential failure points have proper error handling" },
+  { "id": "no-hardcoded-secrets", "description": "No hardcoded API keys, passwords, tokens, or secrets in the code" },
+  { "id": "imports-used", "description": "All imported modules and variables are actually used in the code" },
+  { "id": "no-dead-code", "description": "No unreachable code, unused functions, or commented-out code blocks" },
+  { "id": "functions-documented", "description": "Public functions have JSDoc comments describing their purpose and parameters" }
+]

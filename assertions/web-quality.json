@@ -1,0 +1,12 @@
+[
+  { "id": "no-console-errors", "description": "The page loads without any JavaScript console errors" },
+  { "id": "responsive", "description": "The layout adapts properly to the viewport width without horizontal scrolling" },
+  { "id": "images-loaded", "description": "All images are visible and fully loaded (no broken image icons)" },
+  { "id": "text-readable", "description": "All text is readable with sufficient contrast against its background" },
+  { "id": "no-overflow", "description": "No text or content overflows its container boundaries" },
+  { "id": "links-work", "description": "All visible links have valid href attributes and are clickable" },
+  { "id": "heading-hierarchy", "description": "Headings follow a logical hierarchy (h1 > h2 > h3) without skipping levels" },
+  { "id": "alt-text", "description": "All images have meaningful alt text descriptions" },
+  { "id": "touch-targets", "description": "All interactive elements (buttons, links) are at least 44x44px for touch accessibility" },
+  { "id": "loading-speed", "description": "The page content is fully visible without excessive loading indicators or skeleton screens" }
+]

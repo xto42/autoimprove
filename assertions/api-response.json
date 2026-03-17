@@ -1,0 +1,12 @@
+[
+  { "id": "valid-json", "description": "The response is valid, parseable JSON" },
+  { "id": "has-required-fields", "description": "All required fields specified in the schema are present in the response" },
+  { "id": "correct-types", "description": "All fields have the correct data types (strings are strings, numbers are numbers, etc.)" },
+  { "id": "no-null-required", "description": "Required fields are never null or undefined" },
+  { "id": "error-format", "description": "Error responses follow a consistent format with code, message, and details fields" },
+  { "id": "pagination", "description": "List responses include pagination metadata (total, page, pageSize or equivalent)" },
+  { "id": "consistent-naming", "description": "Field naming follows a consistent convention (camelCase or snake_case, not mixed)" },
+  { "id": "no-sensitive-data", "description": "Response does not expose sensitive data like passwords, tokens, or internal IDs" },
+  { "id": "valid-urls", "description": "All URL fields contain valid, well-formed URLs" },
+  { "id": "timestamps-iso", "description": "All timestamp fields use ISO 8601 format (e.g., 2024-01-15T10:30:00Z)" }
+]
